@@ -19,7 +19,7 @@
 ## 🧑‍💻 About Me
 
 ```text
-Senior Full-Stack Engineer with 4-5 years of experience designing and shipping
+Senior Full-Stack Engineer with 7+ years of experience designing and shipping
 production-grade systems across FinTech, AI, and SaaS domains.
 
 I architect backend systems that are observable, maintainable, and built to
