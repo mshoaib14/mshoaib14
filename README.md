@@ -142,7 +142,7 @@ Projects in this section represent the engineering initiatives being developed a
 | Project | Technical Focus |
 |---|---|
 | [AtlasDocs](https://github.com/mshoaib14/atlasdocs-ai-knowledge-assistant) | Multi-tenant RAG knowledge base: hybrid search (pgvector + full-text), cited answers, FastAPI + Next.js, Docker, CI |
-| Nexus | Multi-Agent AI Systems & Tool Orchestration |
+| [Nexus](https://github.com/mshoaib14/nexus-ai-agent-platform) | AI operations agents: tool calling on real records, human approvals, full execution history, FastAPI + Next.js, Docker, CI |
 | Orbit | Visual Workflow Automation & Execution Engine |
 
 ---
