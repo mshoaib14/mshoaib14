@@ -7,9 +7,9 @@
 
 <br/>
 
-[![Profile Views](https://komarev.com/ghpvc/?username=shoaibatmaca&label=Profile+Views&color=0078D4&style=flat-square)](https://github.com/shoaibatmaca)
-[![GitHub Followers](https://img.shields.io/github/followers/shoaibatmaca?style=flat-square&color=00D4AA&label=Followers)](https://github.com/shoaibatmaca?tab=followers)
-[![GitHub Repositories](https://img.shields.io/badge/Repositories-Explore-0078D4?style=flat-square&logo=github)](https://github.com/shoaibatmaca?tab=repositories)
+[![Profile Views](https://komarev.com/ghpvc/?username=mshoaib14&label=Profile+Views&color=0078D4&style=flat-square)](https://github.com/mshoaib14)
+[![GitHub Followers](https://img.shields.io/github/followers/mshoaib14?style=flat-square&color=00D4AA&label=Followers)](https://github.com/mshoaib14?tab=followers)
+[![GitHub Repositories](https://img.shields.io/badge/Repositories-Explore-0078D4?style=flat-square&logo=github)](https://github.com/mshoaib14?tab=repositories)
 
 </div>
 
@@ -162,11 +162,11 @@ Projects in this section represent the engineering initiatives being developed a
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=shoaibatmaca&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=mshoaib14&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
 
-<img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=shoaibatmaca&theme=github-dark-blue&hide_border=true" />
+<img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=mshoaib14&theme=github-dark-blue&hide_border=true" />
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shoaibatmaca&layout=compact&theme=github_dark&hide_border=true" />
+<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mshoaib14&layout=compact&theme=github_dark&hide_border=true" />
 
 </div>
 
@@ -180,7 +180,7 @@ Projects in this section represent the engineering initiatives being developed a
 <img src="https://img.shields.io/badge/Upwork-Professional%20Profile-14A800?style=for-the-badge&logo=upwork&logoColor=white" />
 </a>
 
-<a href="https://github.com/shoaibatmaca">
+<a href="https://github.com/mshoaib14">
 <img src="https://img.shields.io/badge/GitHub-Engineering%20Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
