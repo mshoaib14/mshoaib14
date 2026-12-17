@@ -18,7 +18,7 @@
 ## Engineering Profile
 
 ```text
-AI SaaS Architect and Full-Stack Engineer with 4+ years of software
+AI SaaS Architect and Full-Stack Engineer with 7+ years of software
 development experience, focused on intelligent application architecture,
 backend engineering, and scalable SaaS solutions.
 
