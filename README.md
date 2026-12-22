@@ -143,6 +143,8 @@ Projects in this section represent the engineering initiatives being developed a
 |---|---|
 | [AtlasDocs](https://github.com/mshoaib14/atlasdocs-ai-knowledge-assistant) | Multi-tenant RAG knowledge base: hybrid search (pgvector + full-text), cited answers, FastAPI + Next.js, Docker, CI |
 | [Nexus](https://github.com/mshoaib14/nexus-ai-agent-platform) | AI operations agents: tool calling on real records, human approvals, full execution history, FastAPI + Next.js, Docker, CI |
+| [MCP Integration Hub](https://github.com/mshoaib14/mcp-integration-hub) | Multi-tenant gateway for MCP servers: per-tool policies, approvals tied to exact arguments, append-only audit, PostgreSQL row-level security, FastAPI, Docker, CI |
+| [EvalOps](https://github.com/mshoaib14/evalops) | Release gates for LLM, RAG and agent systems: versioned datasets, retrieval and trajectory metrics, calibrated judges, baseline comparison, CI exit codes |
 | Orbit | Visual Workflow Automation & Execution Engine |
 
 ---
