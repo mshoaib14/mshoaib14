@@ -145,6 +145,7 @@ Projects in this section represent the engineering initiatives being developed a
 | [Nexus](https://github.com/mshoaib14/nexus-ai-agent-platform) | AI operations agents: tool calling on real records, human approvals, full execution history, FastAPI + Next.js, Docker, CI |
 | [MCP Integration Hub](https://github.com/mshoaib14/mcp-integration-hub) | Multi-tenant gateway for MCP servers: per-tool policies, approvals tied to exact arguments, append-only audit, PostgreSQL row-level security, FastAPI, Docker, CI |
 | [EvalOps](https://github.com/mshoaib14/evalops) | Release gates for LLM, RAG and agent systems: versioned datasets, retrieval and trajectory metrics, calibrated judges, baseline comparison, CI exit codes |
+| [AgentSec](https://github.com/mshoaib14/agentsec-ai-security-platform) | Security assessment for AI applications: 41 checks across prompt injection, tool abuse and retrieval, OWASP LLM Top 10 and MITRE ATLAS threat models, evidence, retests, PDF reports, CI gate |
 | Orbit | Visual Workflow Automation & Execution Engine |
 
 ---
